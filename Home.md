@@ -1,1 +1,1 @@
-ToDo List: https://docs.google.com/spreadsheets/d/1tYicC6X6ahbauccZLS_QpkV6r3TL735FcKxEiIpcMuQ/edit?usp=sharing
+ToDo List: https://tinyurl.com/SlackStatAPPTODO
